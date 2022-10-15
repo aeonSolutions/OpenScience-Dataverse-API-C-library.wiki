@@ -5,4 +5,4 @@ Dataverse dataverse = new Dataverse();
 ```
 
 
-See Stack Overflow question "[How to initialize a class in C++?](https://stackoverflow.com/questions/43038503/how-to-initialize-a-class-in-c)" for a more elaborate explanation  
+See Stack Overflow's question "[How to initialize a class in C++?](https://stackoverflow.com/questions/43038503/how-to-initialize-a-class-in-c)" for a more elaborate explanation  
