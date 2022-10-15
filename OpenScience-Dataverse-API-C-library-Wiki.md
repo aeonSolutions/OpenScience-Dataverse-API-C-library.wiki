@@ -41,6 +41,8 @@ Native | Upload file | POST `/api/datasets/:persistentId/add?persistentId=` | Y 
 <br />
 <br />
 
+[![](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png)](http://dataverse.org)
+
 ### Official API guide
 The Official API Guide can be found [here](https://guides.dataverse.org/en/latest/api/index.html). The Dataverse Software APIs allow users to accomplish many tasks such as…
 - creating datasets
@@ -72,8 +74,8 @@ Contents:
   - [Frequently Asked Questions](https://guides.dataverse.org/en/latest/api/intro.html#frequently-asked-questions)
   - [Getting Help](https://guides.dataverse.org/en/latest/api/intro.html#getting-help)
 
-[![](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png)](http://dataverse.org)
-
+<br />
+<br />
 ______________________________________________________________________________________________________________________________
 ### License
 2022 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
