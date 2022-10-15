@@ -41,6 +41,11 @@ Native | Upload file | POST `/api/datasets/:persistentId/add?persistentId=` | Y 
 <br />
 <br />
 
+### Official API guide
+The Official API Guide can be found [here](https://guides.dataverse.org/en/latest/api/index.html).
+
+[![](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png)](http://dataverse.org)
+
 ______________________________________________________________________________________________________________________________
 ### License
 2022 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
