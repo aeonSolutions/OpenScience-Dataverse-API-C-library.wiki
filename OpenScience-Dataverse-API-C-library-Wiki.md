@@ -1,5 +1,3 @@
-# OpenScience Dataverse API C library Wiki
-
 ### Index
 - Library compatibility 
 - Library installation and initialization
