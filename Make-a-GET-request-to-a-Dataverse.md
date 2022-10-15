@@ -1,4 +1,6 @@
-To make a custom GET request to a Dataverse one needs to call the function method `String GetInfoFromDataverse(String URL);` in the following piece of code a GET request is made to request lock state on a specific dataset id:
+To make a custom GET request to a Dataverse one needs to call the function method `String GetInfoFromDataverse(String url);`
+
+In the following piece of code a GET request is made to request the lock state on a specific dataset id:
 
 <br>
 
@@ -12,8 +14,9 @@ String rawResponse = dataverse::GetInfoFromDataverse(url);
 ```
 
 <br>
+The function method returns a string with the `rawResponse` from the `dataverse` server. 
 
-The function method returns a string with the `rawResponse` from the `dataverse` server. This raw response can next be digested into JSon using the appropriate Json class library. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project `#include <ArduinoJson.h>`. And add the following piece of code to do Json serialization of the response string. 
+Next `rawResponse` can be digested into a JSon using the appropriate Json class library specific to the platform one is coding. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project (`#include <ArduinoJson.h>`). JSON serialization of the response string can be done like in the following piece of code
 
 <br>
 
