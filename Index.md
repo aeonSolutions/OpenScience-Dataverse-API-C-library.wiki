@@ -4,3 +4,51 @@ OpenScience Dataverse API C library
 - [How to Install the Dataverse library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/How-to-Install-the-Dataverse-library)
 - [Initialize the Dataverse Class Library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Initialize-the-Dataverse-Class-Library)
 - [Make a GET request to a Dataverse](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Make-a-GET-request-to-a-Dataverse)
+
+
+<br>
+<br>
+
+## Library API Implementation Progress
+
+API | Endpoint | URL | Implemented ?| Notes 
+------|----------|-----|--------------|-------
+Native|Dataverses | POST 'api/dataverses/$id' | Y| - 
+| -   | -         | GET `api/dataverses/$id` | Y | -
+| -   | -         | GET `api/dataverses/$id/contents` | N | -
+| -   | -         | DELETE `api/dataverses/$id` | N | -
+| -   | -         | POST `api/dataverses/$id/datasets` | N | -
+| -   | -         | POST `api/dataverses/$identifier/actions/:publish` | N | -
+Native|Datasets | GET `api/datasets/$id/versions` | N| -
+| -   | -         | GET `/api/datasets/$id/locks` | Y | -
+| -   | -         | DELETE `api/datasets/$id` | N | -
+| -   | -         | POST `api/dataverses/$id` | N | -
+| -   | -         | GET `PUT api/datasets/$id/versions/:draft?` | N | -
+| -   | -         | POST `PUT api/datasets/$id/actions/:publish?type=$type` | N | -
+Native|MetadataBlocks | GET `api/metadatablocks` | N| -
+| -   | -         | GET ` api/metadatablocks/$identifier` | N| -
+Search | - | GET `api/search` | N | -
+Native | Upload file | POST `/api/datasets/:persistentId/add?persistentId=` | Y | Add a file to a dataset
+
+
+<br />
+<br />
+
+______________________________________________________________________________________________________________________________
+### License
+2022 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+______________________________________________________________________________________________________________________________
+
+<br />
+<br />
+
+### Be supportive of my dedication and work towards technology education and buy me a cup of coffee
+Buy me a cup of coffee, a slice of pizza or a book to help me study, eat and think new PCB design files.
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" data-canonical-src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="70" />](https://www.buymeacoffee.com/migueltomas)
+
+<br />
+<br />
