@@ -1,5 +1,6 @@
 ### Index
 - Library compatibility 
+
   This is a C-based cross-platform library compatible with all operating systems. 
 - Library installation and initialization
   - [How to Install the Dataverse library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/How-to-Install-the-Dataverse-library)
