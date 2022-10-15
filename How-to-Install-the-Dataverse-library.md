@@ -4,8 +4,10 @@ To add this library to an existing C project one needs to copy the library files
 #include "Dataverse.h"
 ```
 
-Depending on the type of include one needs / wants to make Library can be included like shown above and below 
+Depending on the type of include one needs / wants to make Library can be included shown above and below 
 
 ```c
 #include <Dataverse.h>
 ```
+
+See Stack Overflow question "[The case against path expressions in #include directives](https://softwareengineering.stackexchange.com/questions/407056/the-case-against-path-expressions-in-include-directives)" for a more elaborate explanation of the include directive  
