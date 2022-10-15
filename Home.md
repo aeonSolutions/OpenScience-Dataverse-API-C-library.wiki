@@ -1,17 +1,18 @@
 ### Index
-- Library compatibility 
+- **Library compatibility** 
 
   This is a C-based cross-platform library compatible with all operating systems. 
-- Library installation and initialization
+- **Library installation and initialization**
   - [How to Install the Dataverse library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/How-to-Install-the-Dataverse-library)
   - [Initialize the Dataverse Class Library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Initialize-the-Dataverse-Class-Library)
 
 
-- HTTP GET Requests
+- **HTTP GET Requests**
   - [Make a GET request to a Dataverse](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Make-a-GET-request-to-a-Dataverse)
 
 
-- HTTP POST Requests
+- **HTTP POST Requests**
+  - (soon...)
 
 <br>
 <br>
