@@ -16,7 +16,7 @@ String rawResponse = dataverse::GetInfoFromDataverse(url);
 <br>
 The function method returns a string with the `rawResponse` from the `dataverse` server. 
 
-Next `rawResponse` can be digested into a JSon using the appropriate Json class library specific to the platform one is coding. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project (`#include <ArduinoJson.h>`). JSON serialization of the response string can be done like in the following piece of code
+Next `rawResponse` can be digested into a JSON using the appropriate Json class library specific to the platform one is coding. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project (`#include <ArduinoJson.h>`). JSON serialization of the response string can be done like in the following piece of code
 
 <br>
 
