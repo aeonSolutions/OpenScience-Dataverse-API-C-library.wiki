@@ -23,7 +23,7 @@
 
 API | Endpoint | URL | Implemented ?| Notes 
 ------|----------|-----|--------------|-------
- |Dataverses | POST 'api/dataverses/$id' | Y| - 
+| - |Dataverses | POST 'api/dataverses/$id' | Y| - 
 | ✓  | -         | GET `api/dataverses/$id` | Y | ✓ Wiki
 | ✓   | -         | GET `api/dataverses/$id/contents` | Y | ✓ Wiki
 | -   | -         | DELETE `api/dataverses/$id` | N | -
