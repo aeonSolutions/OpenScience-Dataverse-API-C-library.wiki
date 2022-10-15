@@ -9,7 +9,7 @@ String url="/api/datasets/"+ id +"/locks";
 String rawResponse = dataverse::GetInfoFromDataverse(url);
 ```
 
-The function method returns a string with the `rawResponse` from the `dataverse` server. This raw response can next be digested into JSon using the appropriate Json class library. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project `#include <ArduinoJson.h>`. More info about this particular library can be found at the ArduinoJson website [here](https://arduinojson.org).
+The function method returns a string with the `rawResponse` from the `dataverse` server. This raw response can next be digested into JSon using the appropriate Json class library. On embedded firmware programming of smart devices, the `ArduinoJson` library must be included in the project `#include <ArduinoJson.h>`. And add the following piece of code to do Json serialization of the response string. 
 
 ```c
       bool uploadStatusNotOK=true;
@@ -39,3 +39,5 @@ The function method returns a string with the `rawResponse` from the `dataverse`
     }
   
 ```
+
+More info about this particular library can be found at the ArduinoJson website [here](https://arduinojson.org).
