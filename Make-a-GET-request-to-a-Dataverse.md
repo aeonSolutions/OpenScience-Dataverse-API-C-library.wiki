@@ -1,6 +1,6 @@
 To make a custom GET request to a Dataverse one needs to call the function method `String GetInfoFromDataverse(String url);`
 
-In the following piece of code a GET request is made to request the lock state on a specific dataset id:
+In the following piece of code a GET request is made to request the lock state on a specific dataset id (unsigned long):
 
 <br>
 
