@@ -21,7 +21,7 @@
 
 <br>
 
-API | Endpoint | URL | Implemented ?| Notes 
+Wiki? | Endpoint | URL | Implemented?| Notes 
 ------|----------|-----|--------------|-------
 | |Dataverses | POST 'api/dataverses/$id' | Y| - 
 | ✓  | -         | GET `api/dataverses/$id` | Y | ✓ Wiki
