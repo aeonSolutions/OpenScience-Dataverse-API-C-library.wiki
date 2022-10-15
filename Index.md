@@ -1,4 +1,4 @@
-OpenScience Dataverse API C library
+# OpenScience Dataverse API C library WiKi
 
 *Index*
 - [How to Install the Dataverse library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/How-to-Install-the-Dataverse-library)
