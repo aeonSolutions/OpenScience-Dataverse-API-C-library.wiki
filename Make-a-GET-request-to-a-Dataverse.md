@@ -31,7 +31,6 @@ The function method returns a string with the `rawResponse` from the `dataverse`
       }else{
          String stat = datasetInfoJson["status"];
          if(datasetInfoJson.containsKey("lockType")){
-
            String locktype = datasetInfoJson["data"]["lockType"];           
            mserial.printStrln("There is a Lock on the dataset: "+ locktype); 
            mserial.printStrln("Upload of most recent data is not possible without removal of the lock.");  
