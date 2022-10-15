@@ -10,4 +10,4 @@ Depending on the type of include one needs / wants to make Library can be includ
 #include <Dataverse.h>
 ```
 
-See Stack Overflow question "[The case against path expressions in #include directives](https://softwareengineering.stackexchange.com/questions/407056/the-case-against-path-expressions-in-include-directives)" for a more elaborate explanation of the include directive  
+See Stack Overflow's question "[The case against path expressions in #include directives](https://softwareengineering.stackexchange.com/questions/407056/the-case-against-path-expressions-in-include-directives)" for a more elaborate explanation of the include directive  
