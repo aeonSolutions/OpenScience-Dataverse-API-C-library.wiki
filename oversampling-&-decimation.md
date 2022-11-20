@@ -8,22 +8,22 @@ At first bounce, the method appeared to be incredibly simple, to get n extra bit
 
 I usually over-sample one power more than needed for my target resolution, so I’d use for four extra bits to be sure of that order of magnitude improvement, which requires the sum of 44= 256 readings:
 
-<code>
+```c
 uint32_t extraBits=0;    // use an unsigned integer or the bit shifting goes wonky
-<code>
 for (int k = 0; k< 255; k++) {
-<code>
    extraBits = extraBits +analogRead(AnalogInputPin);
-<code>
 }
-</code>
+```
+
 
 
 which is then decimated by [bit shifting](http://playground.arduino.cc/Code/BitMath#bit_shift) right by n positions:
 
-`
+
+```c
 Oversampled ADC reading = (extraBits >> 4);
-`
+```
+
 
 This combination lets you infer the sub-LSB information provided there is enough random noise in the signal for the lowest ADC bits to toggle up and down while you gather those readings. But without the noise, all of the original ADC readings are the same, and the oversampling technique [does not work](http://forum.arduino.cc/index.php?topic=91042.0). To figure out how fast your ADC is running:
 
