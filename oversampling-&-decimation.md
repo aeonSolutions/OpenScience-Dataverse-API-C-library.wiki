@@ -40,8 +40,6 @@ Your sensors output must be stable while you gather these samples and this limit
 
 ### How to read the ADC asynchronously
 
-(more info [here](http://www.gammon.com.au/interrupts) )
-
 ```c
 // Note: Before calling this function, I change to the internal 1.1v aref and set the ADC prescalars
 // but you can leave them at the defaults: see: https://www.gammon.com.au/adc for more details
@@ -79,12 +77,16 @@ return accumulatedReading;
 ISR (ADC_vect)     // ADC complete ISR needed for asyncOversample function  
   {  adcReading = ADCL | (ADCH << 8);adcDone = true; }
 ```
-### Reading dynamic resistance values over a wide range
-Read answers on stackoverflow [here](https://electronics.stackexchange.com/questions/348751/reading-dynamic-resistance-values-over-a-wide-range))
 
+(more info [here](http://www.gammon.com.au/interrupts) )
+
+<br>
+
+### Reading dynamic resistance values over a wide range
+Read answers on stackoverflow [here](https://electronics.stackexchange.com/questions/348751/reading-dynamic-resistance-values-over-a-wide-range)
+
+<br>
 
 ### Burst Sampling with the ADS1115 in Continuous Mode
 
-(original article [here](https://thecavepearlproject.org/2020/05/21/using-the-ads1115-in-continuous-mode-for-burst-sampling/))
-
-The [16-bit ADS1115](http://www.ti.com/lit/ds/symlink/ads1114.pdf?&ts=1589919703953) has a programmable amplifier at the front end, with the highest gain setting providing a range of +/- 0.256 v and a resolution of about 8 micro volts.
+The [16-bit ADS1115](http://www.ti.com/lit/ds/symlink/ads1114.pdf?&ts=1589919703953) has a programmable amplifier at the front end, with the highest gain setting providing a range of +/- 0.256 v and a resolution of about 8 micro volts. Original article [here](https://thecavepearlproject.org/2020/05/21/using-the-ads1115-in-continuous-mode-for-burst-sampling/)
