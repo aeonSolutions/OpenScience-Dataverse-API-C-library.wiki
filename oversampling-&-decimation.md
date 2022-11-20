@@ -10,9 +10,11 @@ I usually over-sample one power more than needed for my target resolution, so Iâ
 
 <code>
 uint32_t extraBits=0;    // use an unsigned integer or the bit shifting goes wonky
-
+<code>
 for (int k = 0; k< 255; k++) {
+<code>
    extraBits = extraBits +analogRead(AnalogInputPin);
+<code>
 }
 </code>
 
