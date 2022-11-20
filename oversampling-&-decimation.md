@@ -9,7 +9,6 @@ At first bounce, the method appeared to be incredibly simple, to get n extra bit
 I usually over-sample one power more than needed for my target resolution, so I’d use for four extra bits to be sure of that order of magnitude improvement, which requires the sum of 44= 256 readings:
 
 `
-
 uint32_t extraBits=0;    // use an unsigned integer or the bit shifting goes wonky
 
 for (int k = 0; k< 255; k++) {
@@ -17,34 +16,27 @@ for (int k = 0; k< 255; k++) {
 extraBits = extraBits +analogRead(AnalogInputPin);
 
 }
-
 `
 which is then decimated by [bit shifting](http://playground.arduino.cc/Code/BitMath#bit_shift) right by n positions:
 
 `
-
 Oversampled ADC reading = (extraBits >> 4);
-
 `
 
 This combination lets you infer the sub-LSB information provided there is enough random noise in the signal for the lowest ADC bits to toggle up and down while you gather those readings. But without the noise, all of the original ADC readings are the same, and the oversampling technique [does not work](http://forum.arduino.cc/index.php?topic=91042.0). To figure out how fast your ADC is running:
 
 
 `
-
 System clock / prescalar = ADC clock,  ADC clock /13 = # of ADC reads/second
-
 `
 
 The core clock speed on 3.3v promini style boards is 8 MHz, providing:
 
 `
-
 8 MHz / 64 = 125 kHz /13 ticks    = 9600 /sec      (256 reads =27.6ms, 1024 =106ms, 4096 =426ms)  (default) 
 8 MHz / 32 = 250 kHz /13             = 19230 /sec     (256 reads = 13ms,  1024=53ms, 4096=200ms)
 8 MHz / 16 = 500 kHz /13             = 38000 /sec     (256 reads = 6.7ms, 1024=27ms, 4096=108ms)
 8 MHz /   8 = 1 MHz /13                 = 76900 /sec     (256 reads = 3.3ms, 1024=13ms, 4096=53ms)
-
 `
 
 
