@@ -10,11 +10,8 @@ I usually over-sample one power more than needed for my target resolution, so Iâ
 
 `
 uint32_t extraBits=0;    // use an unsigned integer or the bit shifting goes wonky
-
 for (int k = 0; k< 255; k++) {
-
 extraBits = extraBits +analogRead(AnalogInputPin);
-
 }
 `
 which is then decimated by [bit shifting](http://playground.arduino.cc/Code/BitMath#bit_shift) right by n positions:
