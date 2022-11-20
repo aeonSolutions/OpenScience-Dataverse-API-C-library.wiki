@@ -42,7 +42,7 @@ Your sensors output must be stable while you gather these samples and this limit
 
 (more info [here](http://www.gammon.com.au/interrupts) )
 
-```
+```c
 // Note: Before calling this function, I change to the internal 1.1v aref and set the ADC prescalars
 // but you can leave them at the defaults: see: https://www.gammon.com.au/adc for more details
 volatile int adcReading;
@@ -84,3 +84,4 @@ ISR (ADC_vect)     // ADC complete ISR needed for asyncOversample function
 
 (original article [here](https://thecavepearlproject.org/2020/05/21/using-the-ads1115-in-continuous-mode-for-burst-sampling/))
 
+The [16-bit ADS1115](http://www.ti.com/lit/ds/symlink/ads1114.pdf?&ts=1589919703953) has a programmable amplifier at the front end, with the highest gain setting providing a range of +/- 0.256 v and a resolution of about 8 micro volts.
