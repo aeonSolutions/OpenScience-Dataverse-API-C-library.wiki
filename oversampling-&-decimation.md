@@ -37,4 +37,3 @@ The core clock speed on 3.3v promini style boards is 8 MHz, providing:
 8 MHz /   8 = 1 MHz /13                 = 76900 /sec     (256 reads = 3.3ms, 1024=13ms, 4096=53ms)
 `
 
-
