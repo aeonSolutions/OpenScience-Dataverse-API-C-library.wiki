@@ -79,6 +79,9 @@ return accumulatedReading;
 ISR (ADC_vect)     // ADC complete ISR needed for asyncOversample function  
   {  adcReading = ADCL | (ADCH << 8);adcDone = true; }
 ```
+### Reading dynamic resistance values over a wide range
+Read answers on stackoverflow [here](https://electronics.stackexchange.com/questions/348751/reading-dynamic-resistance-values-over-a-wide-range))
+
 
 ### Burst Sampling with the ADS1115 in Continuous Mode
 
