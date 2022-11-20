@@ -4,12 +4,15 @@ In oversampling, instead of taking the bare minimum number of samples you need y
 
 At first bounce, the method appeared to be incredibly simple, to get n extra bits of resolution, you need to read the ADC four to the power of n times.  Generally you have to add three extra bits (43= 128 samples) to see approximately an order of magnitude improvement in your real world resolution. With thermistor dividers, you typically get about 0.1°C from the default ADC readings, and 128 samples bumps that to 0.012°C.  Taking (46= 4096) samples would bump that up to ~0.0015°C.
 
+<br>
+
 ```c
 uint32_t extraBits=0;    // use an unsigned integer or the bit shifting goes wonky
 for (int k = 0; k< 255; k++) {
    extraBits = extraBits +analogRead(AnalogInputPin);
 }
 ```
+
 
 which is then decimated by [bit shifting](http://playground.arduino.cc/Code/BitMath#bit_shift) right by n positions:
 
@@ -18,14 +21,21 @@ which is then decimated by [bit shifting](http://playground.arduino.cc/Code/BitM
 Oversampled ADC reading = (extraBits >> 4);
 ```
 
+<br>
 
 This combination lets you infer the sub-LSB information provided there is enough random noise in the signal for the lowest ADC bits to toggle up and down while you gather those readings. But without the noise, all of the original ADC readings are the same, and the oversampling technique [does not work](http://forum.arduino.cc/index.php?topic=91042.0). To figure out how fast your ADC is running:
+
+<br>
 
 ```
 System clock / prescalar = ADC clock,  ADC clock /13 = # of ADC reads/second
 ```
 
+<br>
+
 The core clock speed on 3.3v promini style boards is 8 MHz, providing:
+
+<br>
 
 ```
 8 MHz / 64 = 125 kHz /13 ticks    = 9600 /sec      (256 reads =27.6ms, 1024 =106ms, 4096 =426ms)  (default) 
@@ -34,9 +44,14 @@ The core clock speed on 3.3v promini style boards is 8 MHz, providing:
 8 MHz /   8 = 1 MHz /13                 = 76900 /sec     (256 reads = 3.3ms, 1024=13ms, 4096=53ms)
 ```
 
+
 more info see [here](https://www.gammon.com.au/adc).
 
+<br>
+
 Your sensors output must be stable while you gather these samples and this limits what kind of phenomenon you can measure. At the default ADC clock speed, trying to add six extra bits of resolution (46 = 4096 readings) means you can only capture about 2 samples per second. That’s pretty darned slow for data acquisition! In fact, it’s so pokey that some people implement ring-buffer schemes to provide access to an oversampled reading at any time, without having to grab a whole new set of samples. A neat trick if you are continuously monitoring a sensor that changes slowly, and you have enough memory to play with.  Given the powers of 4 relationship between the different bit depths, it’s easy to see how you might hop-scotch through shorter 64 sample readings, and then combine those into a sort of rolling average version of a 256 sample reading if you don’t have quite enough ram for the full ring buffer approach.
+
+<br>
 
 ### How to read the ADC asynchronously
 
