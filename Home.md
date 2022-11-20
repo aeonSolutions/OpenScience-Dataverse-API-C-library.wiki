@@ -14,6 +14,8 @@
 - **HTTP POST Requests**
   - (soon...)
 
+- **Oversampling-&-Decimation**
+  - [Summary](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Oversampling-&-Decimation)
 <br>
 <br>
 
