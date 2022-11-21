@@ -15,7 +15,7 @@
   - (soon...)
 
 - **Oversampling-&-Decimation**
-  - [Summary](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Oversampling-&-Decimation)
+  - [Short resume](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Oversampling-&-Decimation)
 <br>
 <br>
 
