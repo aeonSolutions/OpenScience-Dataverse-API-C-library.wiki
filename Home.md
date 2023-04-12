@@ -12,7 +12,7 @@
 
 
 - **HTTP POST Requests**
-  - (soon...)
+  - (soon: I start working on this again next month of June 2023)
 
 <br>
 
