@@ -1,20 +1,41 @@
 ### Index
-- **Library compatibility** 
 
-  This is a C-based cross-platform library compatible with all operating systems. 
-- **Library installation and initialization**
+**Library compatibility** 
+
+This is a C++ based library intended for embbeded firmware development, however it can be easily ported and made compatible with any platform or operating systems.
+  
+To port the "Dataverse-API-C-library" to another environment, you only need to find replacement libraries for:
+
+- the WIFI class can be found here: https://github.com/espressif/arduino-esp32/blob/master/libraries/WiFi/src/WiFi.h
+- the HTTP related classes can be found here: https://github.com/espressif/arduino-esp32/tree/master/libraries/HTTPClient/src
+- the arduino Json library is a library to parse JSON data and can be found here: https://github.com/bblanchon/ArduinoJson/tree/6.x
+- the mserial class is a library to output string data to a UART serial data stream , this means you can replace it by printf statements  (or any other ). The mserial class library can be found on this github repository, here:
+https://github.com/aeonSolutions/aeonlabs-ESP32-C-Base-Firmware-Libraries#readme
+
+
+<br>
+
+**Library installation and initialization**
+
   - [How to Install the Dataverse library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/How-to-Install-the-Dataverse-library)
   - [Initialize the Dataverse Class Library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Initialize-the-Dataverse-Class-Library)
 
+<br>
 
-- **HTTP GET Requests**
+**HTTP GET Requests**
+
   - [Make a GET request to a Dataverse](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/wiki/Make-a-GET-request-to-a-Dataverse)
 
+<br>
 
-- **HTTP POST Requests**
-  - (soon: I start working on this again next month of June 2023)
+**HTTP POST Requests**
+
+  - (soon: I start working on this again next month of November 2023)
 
 <br>
+
+<br>
+
 
 There's an ongoing scientific project titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain-like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository)" that utilizes this library. Here's the [link for the documentation](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki). 
 
