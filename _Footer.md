@@ -10,7 +10,6 @@
 <br />
 <br />
 
-
 <p align="center">
   <a href="http://dataverse.org">
     <img  height="125" src="https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png">
@@ -84,12 +83,16 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 ______________________________________________________________________________________________________________________________
 
 <br />
-<br />
 
 ### Be supportive of my dedication and work towards technology and buy me a cup of coffee
 Buy me a cup of coffee, a slice of pizza, or a book to help me study, eat and think of new functionalities to this library.
 
-[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" data-canonical-src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="70" />](https://www.buymeacoffee.com/migueltomas)
+<p align="center">
+  <a href="https://www.buymeacoffee.com/migueltomas">
+    <img  height="50" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png">
+  </a>
+</p>
+
 
 <br />
 <br />
