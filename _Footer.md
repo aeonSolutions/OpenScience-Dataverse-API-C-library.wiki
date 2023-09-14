@@ -10,7 +10,13 @@
 <br />
 <br />
 
-[![](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png)](http://dataverse.org)
+
+<p align="center">
+  <a href="http://dataverse.org">
+    <img  height="125" src="https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverseProject.png">
+  </a>
+</p>
+
 ### The official Dataverse chat: [![Dataverse Chat on Matrix](https://img.shields.io/badge/join-matrix-blue.svg?style=for-the-badge)](https://view.matrix.org/alias/%23dataverse:matrix.org)
 
 **Dataverse API in another coding language**
